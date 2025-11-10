@@ -1,0 +1,34 @@
+/* ======= Header ======= */
+.app-header {
+  background-color: #007bff;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ======= Navbar ======= */
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* ======= Links ======= */
+.nav-link {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #e2e6ea;
+  transform: translateY(-2px);
+}
+
+/* ======= Contenedor Principal ======= */
+.app-main {
+  padding: 2rem;
+  background-color: #f9f9f9;
+  min-height: calc(100vh - 80px);
+}

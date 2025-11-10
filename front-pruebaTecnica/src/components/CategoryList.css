@@ -1,0 +1,127 @@
+/* Contenedor principal */
+.category-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: "Inter", sans-serif;
+}
+
+/* Título */
+.category-title {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+/* Tabla */
+.category-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+/* Cabecera */
+.category-thead {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.category-thead th {
+  text-align: left;
+  padding: 0.8rem 1rem;
+  font-weight: 500;
+}
+
+/* Filas */
+.category-row {
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.2s ease;
+}
+
+.category-row:hover {
+  background-color: #f8f9fa;
+}
+
+/* Celdas */
+.category-row td {
+  padding: 0.8rem 1rem;
+  color: #333;
+}
+
+/* Botones */
+.btn {
+  border: none;
+  border-radius: 0.4rem;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  font-weight: 500;
+  margin-right: 0.4rem;
+}
+
+/* Botón Editar */
+.btn-edit {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.btn-edit:hover {
+  background-color: #e0a800;
+}
+
+/* Botón Eliminar */
+.btn-delete {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-delete:hover {
+  background-color: #b02a37;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .category-container {
+    padding: 1rem;
+  }
+
+  .category-table,
+  .category-thead,
+  .category-row,
+  .category-row td,
+  .category-row th {
+    display: block;
+  }
+
+  .category-thead {
+    display: none;
+  }
+
+  .category-row {
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 0.5rem;
+    padding: 0.8rem;
+  }
+
+  .category-row td {
+    padding: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .category-row td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #555;
+  }
+}

@@ -1,0 +1,66 @@
+/* Contenedor principal */
+.product-detail-container {
+  max-width: 700px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: "Inter", sans-serif;
+}
+
+/* Título del producto */
+.product-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+/* Contenedor de la información */
+.product-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  color: #444;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* Etiquetas <strong> */
+.product-info strong {
+  color: #007bff;
+  font-weight: 600;
+}
+
+/* Estado de carga */
+.product-loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #555;
+  margin-top: 3rem;
+}
+
+/* Efecto hover sobre el contenedor */
+.product-detail-container:hover {
+  transform: translateY(-3px);
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .product-detail-container {
+    padding: 1.5rem;
+    margin: 1.5rem;
+  }
+
+  .product-title {
+    font-size: 1.6rem;
+  }
+
+  .product-info {
+    font-size: 0.95rem;
+  }
+}

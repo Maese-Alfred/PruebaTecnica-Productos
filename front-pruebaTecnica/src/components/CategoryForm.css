@@ -1,0 +1,74 @@
+/* Estilos generales del formulario */
+.category-form {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Título */
+.category-form__title {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+/* Campo de entrada */
+.category-form__input[type="text"] {
+  padding: 0.75rem 1rem;
+  border: 1.5px solid #dcdcdc;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  transition: all 0.2s ease-in-out;
+  outline: none;
+}
+
+.category-form__input[type="text"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+}
+
+/* Mensajes de error */
+.category-form__error {
+  color: #e74c3c;
+  font-size: 0.9rem;
+  margin-top: -0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Botón */
+.category-form__button {
+  background-color: #007bff;
+  color: #fff;
+  padding: 0.8rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.category-form__button:hover {
+  background-color: #0056b3;
+}
+
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 480px) {
+  .category-form {
+    padding: 1.5rem;
+    max-width: 90%;
+  }
+
+  .category-form__title {
+    font-size: 1.3rem;
+  }
+}
